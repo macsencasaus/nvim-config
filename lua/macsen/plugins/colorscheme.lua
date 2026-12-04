@@ -2,6 +2,9 @@ return {
 	{
 		"aktersnurra/no-clown-fiesta.nvim",
 		priority = 1000,
+		config = function()
+			vim.cmd("colorscheme no-clown-fiesta-dark")
+		end,
 	},
 	{
 		"zenbones-theme/zenbones.nvim",
@@ -9,9 +12,6 @@ return {
 		dependencies = {
 			"rktjmp/lush.nvim",
 		},
-		config = function()
-			vim.cmd("colorscheme rosebones")
-		end,
 	},
 	{
 		"folke/tokyonight.nvim",
